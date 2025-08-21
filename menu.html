@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight Bite Menu</title>
+    <style>
+        #header{
+       display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 50px;
+        background-color: rgba(0, 0, 0, 0.5);
+       }
+       #header img {
+            height: 40px;
+            width: 40px;
+        }
+        #header nav a {
+            margin: 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        #back {
+            position: relative;
+            background-image: url(https://knight-bite.com/res/menu/banner.webp);
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 1500px;
+            height: 800px;
+        }
+        .menu {
+            position: absolute;
+            text-align: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .burger {
+            top: 25%; 
+            left: 20%; 
+        }
+        .starters {
+            top: 25%;
+            left: 45%;
+        }
+        .main-course {
+            top: 25%;
+            left: 70%;
+        }
+        .drinks {
+            top: 60%;
+            left: 20%;
+        }
+        .wraps {
+            top: 65%;
+            left: 48%;
+        }
+        .desserts {
+            top: 71%;
+            left: 70%;
+        }
+        .menu img {
+            display: block;
+            margin: 0 auto;
+            max-width: 100px;
+        }
+        .menu .add-icon {
+            margin-top: 10px;
+            max-width: 50px;
+        }
+        .menu div {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <div>
+            <img src="https://order.knight-bite.com/icons/icon.png" alt="Knight Bite Logo">
+            <span>Knight Bite</span>
+        </div>
+        <nav>
+            <a href="">Home</a>
+            <a href="./About.html">About</a>
+            <a href="./menu.html">Menu</a>
+            <a href="./franchise.html">Franchise</a>
+        </nav>
+    </header>
+    <div id="back">
+        <div class="menu burger">
+            <img src="../burger-icon.png" alt="Burgers">
+            <div>BURGERS</div>
+            <img class="add-icon" src="https://knight-bite.com/res/menu/add-icon.svg" alt="Add">
+        </div>
+        <div class="menu starters">
+            <img src="../starters-icon.png" alt="Fries/Starters">
+            <div>FRIES/STARTERS</div>
+            <img class="add-icon" src="https://knight-bite.com/res/menu/add-icon.svg" alt="Add">
+        </div>
+        <div class="menu main-course">
+            <img src="../main-course-icon.png" alt="Main Course">
+            <div>MAIN COURSE</div>
+            <img class="add-icon" src="https://knight-bite.com/res/menu/add-icon.svg" alt="Add">
+        </div>
+        <div class="menu drinks">
+            <img src="../drinks-icon.png" alt="Drinks">
+            <div>DRINKS</div>
+            <img class="add-icon" src="https://knight-bite.com/res/menu/add-icon.svg" alt="Add">
+        </div>
+        <div class="menu wraps">
+            <img src="../wrap-icon.png" alt="Wraps">
+            <div>WRAPS</div>
+            <img class="add-icon" src="https://knight-bite.com/res/menu/add-icon.svg" alt="Add">
+        </div>
+        <div class="menu desserts">
+            <img src="../desserts-icon.png" alt="Desserts">
+            <div>DESSERTS</div>
+            <img class="add-icon" src="https://knight-bite.com/res/menu/add-icon.svg" alt="Add">
+        </div>
+    </div>
+</body>
+</html>
